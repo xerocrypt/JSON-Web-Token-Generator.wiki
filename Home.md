@@ -1,10 +1,11 @@
 Although .NET developers can fetch System.IdentityModel.Tokens.Jwt using the NuGet Package Manager, it's a relatively straightforward task to develop an application for generating tokens using Newtonsoft.Json and System.Security.Cryptography.
 
 Defining the token header fields:
+<code>
             TokenHeader tokenHeader = new TokenHeader();
             tokenHeader.alg = "HS256";
             tokenHeader.typ = "JWT";
-
+</code>
 
 
 Defining the token payload:
